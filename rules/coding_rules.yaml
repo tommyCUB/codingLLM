@@ -1,0 +1,22 @@
+# === Default clinic coding logic ===
+general:
+  - name: "Vitals always documented"
+    condition: "any encounter that includes BP, pulse, temp, weight, or BMI"
+    add_code:
+      hcpcs: [{ code: "3074F", description: "Systolic BP <130 mmHg" },
+              { code: "3078F", description: "Diastolic BP <80 mmHg" }]
+      cpt: [{ code: "99213", description: "Office/outpatient visit, est." }]
+      notes: "If vital signs appear, add relevant BP/BMI codes."
+
+  - name: "Telehealth visit"
+    condition: "if note contains keywords ['telehealth', 'virtual', 'video call']"
+    add_code:
+      cpt: [{ code: "99212-95", description: "Office/outpatient visit, established, via telehealth" }]
+      hcpcs: [{ code: "G2012", description: "Brief communication technology-based service" }]
+      notes: "Use telehealth modifiers if encounter conducted remotely."
+
+  - name: "Physical visit"
+    condition: "if note contains keywords ['in-person', 'exam room', 'clinic visit']"
+    add_code:
+      cpt: [{ code: "99213", description: "Office/outpatient visit, established patient" }]
+      notes: "Default E/M code for in-person visits unless otherwise specified."

@@ -1,0 +1,36 @@
+
+- path: data_raw/HCPCS Codes 2025.txt
+  source_name: HCPCS Codes 2025
+  edition: "2025"
+  publisher: NCHS/CDC
+  type: reference
+  jurisdiction: US
+  effective_date: "2025-01-01"
+  collection: hcpcs
+
+- path: data_raw/ICD-10-CM FY25.pdf
+  source_name: ICD-10-CM FY25
+  edition: "2025"
+  publisher: NCHS/CDC
+  type: reference
+  jurisdiction: US
+  effective_date: "2025-01-01"
+  collection: icd10cm
+
+- path: data_raw/icd10cm-codes-with-dot.txt
+  source_name: ICD-10-CM April 2025
+  edition: "2025"
+  publisher: NCHS/CDC
+  type: reference
+  jurisdiction: US
+  effective_date: "2025-01-01"
+  collection: icd10cm
+
+- path: data_raw/ICD-10-CM 2025.pdf
+  source_name: ICD-10-CM Book 2025
+  edition: "2025"
+  publisher: NCHS/CDC
+  type: reference
+  jurisdiction: US
+  effective_date: "2025-01-01"
+  collection: icd10cm

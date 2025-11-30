@@ -1,0 +1,7 @@
+{
+  "answer": "string",
+  "citations": [
+    { "source_name": "string", "edition": "string", "chunk_index": 0, "quote": "string" }
+  ],
+  "notes": "string"
+}
